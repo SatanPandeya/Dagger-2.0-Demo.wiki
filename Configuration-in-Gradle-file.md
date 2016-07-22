@@ -1,6 +1,7 @@
-Welcome to the **Dagger-2.0-Demo** wiki!
+Welcome to the **Dagger-2.0-Demo** wiki !!!
+-> To implement the Dagger 2.0 
 
--> ### We need to modify the project's **build.gradle** by using :
+-> ### We need to modify the project's **build.gradle** by using :###
 dependencies {
         classpath 'com.android.tools.build:gradle:2.1.0'
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
