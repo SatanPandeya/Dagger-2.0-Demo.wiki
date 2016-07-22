@@ -12,6 +12,7 @@ dependencies {
     }
 
 -> We need to modify the **build.gradle** in your project's app folder and modify it as shown below :
+
 i) Use 
 
 apply plugin: 'com.neenbedankt.android-apt'
