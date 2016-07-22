@@ -1,8 +1,9 @@
-****Welcome to the **Dagger-2.0-Demo** wiki !!!
+****Welcome to the **Dagger-2.0-Demo **wiki !!!
 
 -> We need to modify the project's **build.gradle** by using :
 
 dependencies {
+
         classpath 'com.android.tools.build:gradle:2.1.0'
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
 
@@ -12,10 +13,15 @@ dependencies {
 
 -> We need to modify the **build.gradle** in your project's app folder and modify it as shown below :
 i) Use 
+
 apply plugin: 'com.neenbedankt.android-apt'
+
  and
+
 ii) Use 
+
 dependencies {
+
     testCompile 'junit:junit:4.12'
     compile 'com.android.support:appcompat-v7:23.4.0' // Dagger 2 and Compiler
     compile 'com.google.dagger:dagger:2.2'
