@@ -1,5 +1,7 @@
 **Welcome to the Dagger-2.0-Demo wiki !!!**
 
+## Configration in gradle file !!!
+
 -> We need to modify the project's **build.gradle** by using :
 
 dependencies {
@@ -33,3 +35,9 @@ dependencies {
     compile 'javax.annotation:jsr250-api:1.0'
 
 }
+
+
+## Resources for learning Dagger
+i) http://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
+
+ii) http://vogella.com/tutorials/Dagger/article.html#create-example-project-for-the-usage-of-dagger-2
