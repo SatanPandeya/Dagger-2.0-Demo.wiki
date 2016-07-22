@@ -1,4 +1,4 @@
-****Welcome to the **Dagger-2.0-Demo **wiki !!!
+**Welcome to the Dagger-2.0-Demo wiki !!!**
 
 -> We need to modify the project's **build.gradle** by using :
 
