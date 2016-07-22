@@ -1,7 +1,7 @@
-Welcome to the **Dagger-2.0-Demo** wiki !!!
+****Welcome to the **Dagger-2.0-Demo** wiki !!!
 -> To implement the Dagger 2.0 
 
--> ### We need to modify the project's **build.gradle** by using :###
+-> ### We need to modify the project's **build.gradle** by using :
 dependencies {
         classpath 'com.android.tools.build:gradle:2.1.0'
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
@@ -10,7 +10,7 @@ dependencies {
         // in the individual module build.gradle files
     }
 
--> ### We need to modify the **build.gradle** in your project's app folder and modify it as shown below :
+-> We need to modify the **build.gradle** in your project's app folder and modify it as shown below :
 i) Use 
 apply plugin: 'com.neenbedankt.android-apt'
  and
