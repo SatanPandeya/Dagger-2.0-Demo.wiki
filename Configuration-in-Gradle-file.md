@@ -1,6 +1,5 @@
 ****Welcome to the **Dagger-2.0-Demo** wiki !!!
--> To implement the Dagger 2.0 
-###hhhhhh 
+
 -> We need to modify the project's **build.gradle** by using :
 
 dependencies {
