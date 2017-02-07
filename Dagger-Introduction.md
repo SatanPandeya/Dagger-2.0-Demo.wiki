@@ -55,6 +55,17 @@ Open **build.gradle** in project's app folder and modify as follow:
         provided 'org.glassfish:javax.annotation:10.0-b28'
     }
 
+## Dagger 2 API
+Dagger 2 provides number of special annotations:
+- @Module: For those classes whose methods provides dependencies
+- @Provides: For the methods within @Module classes
+- @Inject: Request a dependency(a constructor, a field, a method)
+- @Component: Bridge between modules and injection
+
+## Dagger 2 Workflow
+
+To implement Dagger 2:
+-- Identify
 
 ### References:
 - https://bitbucket.org/hvisser/android-apt
