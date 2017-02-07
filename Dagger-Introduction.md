@@ -57,19 +57,19 @@ Open **build.gradle** in project's app folder and modify as follow:
 
 ## Dagger 2 API
 Dagger 2 provides number of special annotations:
-- @Module: For those classes whose methods provides dependencies
-- @Provides: For the methods within @Module classes
-- @Inject: Request a dependency(a constructor, a field, a method)
-- @Component: Bridge between modules and injection
+- `@Module`: For those classes whose methods provides dependencies
+- `@Provides`: For the methods within `@Module` classes
+- `@Inject`: Request a dependency(a constructor, a field, a method)
+- `@Component`: Bridge between modules and injection
 
 ## Dagger 2 Workflow
 
 To implement Dagger 2:
 - Identify the dependent objects and its dependencies
-- Create a class with the @Module annotation, using the @Provides annotation for every method that returns a dependency.
-- Request dependencies in your dependent objects using the @Inject annotation.
-- Create an interface using the @Component annotation and add the classes with the @Module annotation created in the second step.
-- Create an object of the @Component interface to instantiate the dependent object with its dependencies.
+- Create a class with the `@Module` annotation, using the `@Provides` annotation for every method that returns a dependency.
+- Request dependencies in your dependent objects using the `@Inject` annotation.
+- Create an interface using the `@Component` annotation and add the classes with the `@Module` annotation created in the second step.
+- Create an object of the `@Component` interface to instantiate the dependent object with its dependencies.
 
 ### References:
 - https://bitbucket.org/hvisser/android-apt
