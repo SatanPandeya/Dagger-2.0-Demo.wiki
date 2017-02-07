@@ -54,3 +54,10 @@ Open **build.gradle** in project's app folder and modify as follow:
         apt 'com.google.dagger:dagger-compiler:2.0.2'
         provided 'org.glassfish:javax.annotation:10.0-b28'
     }
+
+
+### References:
+- https://bitbucket.org/hvisser/android-apt
+- https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
+- https://www.codeproject.com/Articles/1098822/Learn-Android-MVP-Pattern-By-Example
+- http://tutorials.jenkov.com/ood/understanding-dependencies.html
