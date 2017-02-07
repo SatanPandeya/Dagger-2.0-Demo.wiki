@@ -65,7 +65,11 @@ Dagger 2 provides number of special annotations:
 ## Dagger 2 Workflow
 
 To implement Dagger 2:
--- Identify
+- Identify the dependent objects and its dependencies
+- Create a class with the @Module annotation, using the @Provides annotation for every method that returns a dependency.
+- Request dependencies in your dependent objects using the @Inject annotation.
+- Create an interface using the @Component annotation and add the classes with the @Module annotation created in the second step.
+- Create an object of the @Component interface to instantiate the dependent object with its dependencies.
 
 ### References:
 - https://bitbucket.org/hvisser/android-apt
